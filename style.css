@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b1d26;
+  color: #fff;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+
+.header {
+  position: absolute;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.account {
+  background: none;
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  color: white;
+  cursor: pointer;
+}
+
+
+.hero {
+  height: 100vh;
+  background: url("./body-bg.png") center/cover no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.6), #0b1d26);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.subtitle {
+  color: #fbd784;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  max-width: 500px;
+}
+
+.scroll {
+  display: inline-block;
+  margin-top: 20px;
+  color: #fff;
+}
+
+
+.content {
+  padding: 100px 0;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  margin-bottom: 80px;
+  gap: 40px;
+}
+
+.card img {
+  width: 50%;
+  border-radius: 10px;
+}
+
+.text {
+  width: 50%;
+}
+
+.number {
+  font-size: 40px;
+  color: #fbd784;
+}
+
+.text h3 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.text p {
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+.text a {
+  color: #fbd784;
+  text-decoration: none;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid #333;
+}
